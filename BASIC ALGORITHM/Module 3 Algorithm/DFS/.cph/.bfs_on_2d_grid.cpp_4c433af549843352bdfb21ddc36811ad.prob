@@ -1,0 +1,1 @@
+{"name":"Local: bfs_on_2d_grid","url":"e:\\BASIC ALGORITHM\\Module 3 Algorithm\\DFS\\bfs_on_2d_grid.cpp","tests":[{"id":1739456380019,"input":"3 4\n....\n....\n....\n1 2\n2 0","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"e:\\BASIC ALGORITHM\\Module 3 Algorithm\\DFS\\bfs_on_2d_grid.cpp","group":"local","local":true}

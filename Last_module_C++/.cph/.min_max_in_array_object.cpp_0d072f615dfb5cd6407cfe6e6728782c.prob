@@ -1,0 +1,1 @@
+{"name":"Local: min_max_in_array_object","url":"e:\\Last_module_C++\\min_max_in_array_object.cpp","tests":[{"id":1732982678018,"input":"6\nsakib 15 89\nrakib 18 78\nakib 28 75\nsifat 24 92\nrifat 23 95\nifat 17 86","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"e:\\Last_module_C++\\min_max_in_array_object.cpp","group":"local","local":true}

@@ -1,0 +1,1 @@
+{"name":"Local: knapsack_using_dp","url":"e:\\BASIC ALGORITHM\\Module 15 Algorithm\\KnapSack\\knapsack_using_dp.cpp","tests":[{"id":1741508967182,"input":"4\n10 4 7 5\n4 3 2 5\n8","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"e:\\BASIC ALGORITHM\\Module 15 Algorithm\\KnapSack\\knapsack_using_dp.cpp","group":"local","local":true}

@@ -1,0 +1,1 @@
+{"name":"Local: array_of_object_part_3","url":"e:\\Last_module_C++\\array_of_object_part_3.cpp","tests":[{"id":1733034744463,"input":"6\nsakib 15 89\nrakib 18 78\nakib 28 75\nsifat 24 92\nrifat 23 95\nifat 17 86","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"e:\\Last_module_C++\\array_of_object_part_3.cpp","group":"local","local":true}

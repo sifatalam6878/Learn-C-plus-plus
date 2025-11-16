@@ -1,0 +1,18 @@
+  
+   N = 1000
+
+   Constant:        o(1)          -> 1
+   Linear:          o(N)          -> 1000
+   Logarithmic:     o(logN)       -> 10
+   square root:     o(sqrt(N))    -> 32
+   Quadratic:       o(N*N)        -> 1000000
+   Linearithmic:    O(NlogN)      -> 10000
+
+
+
+   1. Constant:        o(1)
+   2. Logarithmic:     o(logN)
+   3. square root:     o(sqrt(N))
+   4. Linear:          o(N)
+   5.Linearithmic:     o(NlogN)
+   6.Quadratic:        o(N*N)

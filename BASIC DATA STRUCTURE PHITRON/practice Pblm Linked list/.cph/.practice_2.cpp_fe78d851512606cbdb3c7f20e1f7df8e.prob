@@ -1,0 +1,1 @@
+{"name":"Local: practice_2","url":"e:\\practice Pblm Linked list\\practice_2.cpp","tests":[{"id":1734599040105,"input":"5 4 8 6 2 1 -1","output":"NO"},{"id":1734599050747,"input":"2 4 5 6 7 4 -1","output":"YES"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"e:\\practice Pblm Linked list\\practice_2.cpp","group":"local","local":true}

@@ -1,0 +1,1 @@
+{"name":"Local: convert_array_to_BST","url":"e:\\BASIC DATA STRUCTURE PHITRON\\Bainary Tree\\module 3\\convert_array_to_BST.cpp","tests":[{"id":1737649285702,"input":"6\n2 5 8 11 15 18","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"e:\\BASIC DATA STRUCTURE PHITRON\\Bainary Tree\\module 3\\convert_array_to_BST.cpp","group":"local","local":true}
